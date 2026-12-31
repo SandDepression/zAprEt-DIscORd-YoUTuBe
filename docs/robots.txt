@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sanddepression.github.io/zAprEt-DIscORd-YoUTuBe/sitemap.xml
